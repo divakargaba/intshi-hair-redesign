@@ -19,34 +19,53 @@
   <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
 </div></header>
 <main>
-<section class="hero2">
+<section class="hero2" id="hero">
   <div class="wrap hero2-grid">
     <div class="hero2-text">
       <a class="rating" href="#reviews"><span class="stars" aria-hidden="true">★★★★★</span><span><b>5.0</b> from 64 Google reviews</span></a>
-      <h1>Braids, locs <em>and</em> cornrows, made to last.</h1>
+      <h1><span class="ln"><span>Braids, locs</span></span><span class="ln"><span><em>and</em> cornrows,</span></span><span class="ln"><span>made to last.</span></span></h1>
       <p class="lede">A Calgary braiding studio with gentle hands. See every price up front and book your chair in about a minute.</p>
       <div class="hero-act">
         <a class="btn glow" href="book.html">Book an appointment</a>
         <a class="btn ghost" href="services.html">Styles and prices</a>
       </div>
     </div>
-    <div class="cluster" aria-hidden="true">
-      <div class="blob b1"><img src="assets/ginger-boho.webp" alt=""></div>
-      <div class="blob b2"><img src="assets/curls-smile.webp" alt=""></div>
-      <div class="blob b3"><img src="assets/braids-beads.webp" alt=""></div>
+    <div class="cluster" id="cluster">
+      <div class="blob b1" style="--k:14"><img src="assets/ginger-boho.webp" alt="Long ginger boho braids"></div>
+      <div class="blob b2" style="--k:-22"><img src="assets/curls-smile.webp" alt="A client smiling with French curl braids"></div>
+      <div class="blob b3" style="--k:30"><img src="assets/braids-beads.webp" alt="Bob braids finished with gold beads"></div>
+      <div class="blob b4" style="--k:-12"><img src="assets/cornrow-bun.webp" alt="Stitch cornrows into a braided bun"></div>
+      <a class="badge" href="book.html" aria-label="Book your chair">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="ring" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text><textPath href="#ring">Book your chair • Book your chair • </textPath></text></svg>
+        <span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 18L18 6M9 6h9v9"/></svg></span>
+      </a>
     </div>
   </div>
+  <div class="wrap"><dl class="nums" id="nums">
+    <div><dt>Google rating</dt><dd data-n="5" data-d="1">5.0</dd></div>
+    <div><dt>Reviews</dt><dd data-n="64">64</dd></div>
+    <div><dt>Styles to choose from</dt><dd data-n="119">119</dd></div>
+    <div><dt>Deposit to book</dt><dd data-n="30" data-p="$">$30</dd></div>
+  </dl></div>
   <div class="tape" aria-hidden="true"><div class="tape-in">
     <span>Knotless braids</span><span>Boho</span><span>French curls</span><span>Fulani</span><span>Island twists</span><span>Soft locs</span><span>Stitch cornrows</span><span>Passion twists</span><span>Starter locs</span>
     <span>Knotless braids</span><span>Boho</span><span>French curls</span><span>Fulani</span><span>Island twists</span><span>Soft locs</span><span>Stitch cornrows</span><span>Passion twists</span><span>Starter locs</span>
   </div></div>
 </section>
 
-<section class="sec" id="styles">
+<section class="reel" id="reel" aria-labelledby="reel-h">
+  <div class="reel-pin">
+    <div class="wrap reel-head"><h2 id="reel-h">Fresh from <em>the chair</em></h2><a class="link" href="gallery.html">See the gallery</a></div>
+    <div class="reel-view" id="reel-view"><ul class="reel-track" id="reel-track"></ul></div>
+    <div class="wrap"><div class="reel-bar" aria-hidden="true"><i id="reel-bar"></i></div></div>
+  </div>
+</section>
+
+<section class="sec night" id="styles">
   <div class="wrap finder">
     <div>
       <h2>Find <em>your</em> style</h2>
-      <p class="muted" style="margin:10px 0 26px;max-width:26em">Thirteen kinds of style, 119 options. Each one shows its price and how long it takes.</p>
+      <p class="dim" style="margin:10px 0 26px;max-width:26em">Thirteen kinds of style, 119 options. Each one shows its price and how long it takes.</p>
       <div class="stylelist" id="cats"></div>
     </div>
     <div class="preview" aria-hidden="true"><div class="blob" id="pv"><img id="pv-img" src="assets/red-jumbo.webp" alt=""></div><p id="pv-cap">Braids</p></div>
@@ -56,6 +75,7 @@
 <section class="sec band">
   <div class="wrap">
     <h2>Booked in <em>about a minute</em></h2>
+    <svg class="braid" id="braid" viewBox="0 0 1160 60" preserveAspectRatio="none" aria-hidden="true"></svg>
     <ol class="steps">
       <li class="rv"><h3>Pick your style</h3><p>Every style shows its price, how long it takes, and whether the hair is included.</p></li>
       <li class="rv"><h3>Choose a day and time</h3><p>You see real openings and pick the one that suits you. No messages back and forth.</p></li>
@@ -64,20 +84,18 @@
   </div>
 </section>
 
-<section class="sec">
-  <div class="wrap studio">
-    <div class="blob wide rv"><img src="assets/studio.webp" alt="The Intshi Hair studio waiting area with two cream armchairs, a round side table and glowing wall lights" width="1434" height="1074"></div>
-    <div>
-      <h2>A calm studio, <em>gentle hands</em></h2>
-      <p>Intshi Hair specialises in professional braiding: braids, cornrows, loc retwists and styling, boho braids and more. The aim is a style that looks beautiful, lasts, and protects the health of your natural hair.</p>
-      <ul class="ticks">
-        <li>Professional braiding specialists</li>
-        <li>Neat, long-lasting styles</li>
-        <li>A focus on healthy hair care</li>
-        <li>Friendly, personal service</li>
-      </ul>
-    </div>
-  </div>
+<section class="room" id="room">
+  <img src="assets/studio.webp" alt="The Intshi Hair studio waiting area with two cream armchairs, a round side table and glowing wall lights" width="1434" height="1074">
+  <div class="wrap"><div class="room-text">
+    <h2>A calm studio, <em>gentle hands</em></h2>
+    <p>Intshi Hair specialises in professional braiding: braids, cornrows, loc retwists and styling, boho braids and more. The aim is a style that looks beautiful, lasts, and protects the health of your natural hair.</p>
+    <ul class="ticks">
+      <li>Professional braiding specialists</li>
+      <li>Neat, long-lasting styles</li>
+      <li>A focus on healthy hair care</li>
+      <li>Friendly, personal service</li>
+    </ul>
+  </div></div>
 </section>
 
 <section class="sec night" id="reviews">
@@ -116,6 +134,7 @@
   </div>
 </section>
 
+<div class="faces" aria-hidden="true"><div class="faces-in" id="faces"></div></div>
 <section class="cta">
   <div class="wrap"><h2>Ready for your <em>next style?</em></h2><p>Pick a style, pick a time, and your chair is held.</p><a class="btn glow" href="book.html">Book an appointment</a></div>
 </section>
