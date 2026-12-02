@@ -30,15 +30,10 @@
         <a class="btn ghost" href="services.html">Styles and prices</a>
       </div>
     </div>
-    <div class="cluster" id="cluster">
-      <div class="blob b1" style="--k:14"><img src="assets/ginger-boho.webp" alt="Long ginger boho braids"></div>
-      <div class="blob b2" style="--k:-22"><img src="assets/curls-smile.webp" alt="A client smiling with French curl braids"></div>
-      <div class="blob b3" style="--k:30"><img src="assets/braids-beads.webp" alt="Bob braids finished with gold beads"></div>
-      <div class="blob b4" style="--k:-12"><img src="assets/cornrow-bun.webp" alt="Stitch cornrows into a braided bun"></div>
-      <a class="badge" href="book.html" aria-label="Book your chair">
-        <svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="ring" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text><textPath href="#ring">Book your chair • Book your chair • </textPath></text></svg>
-        <span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 18L18 6M9 6h9v9"/></svg></span>
-      </a>
+    <div class="arches">
+      <figure><img src="assets/ginger-boho.webp" alt="Long ginger boho braids"></figure>
+      <figure><img src="assets/curls-smile.webp" alt="A client smiling with French curl braids"></figure>
+      <figure><img src="assets/braids-beads.webp" alt="Bob braids finished with gold beads"></figure>
     </div>
   </div>
   <div class="wrap"><dl class="nums" id="nums">
@@ -53,19 +48,11 @@
   </div></div>
 </section>
 
-<section class="reel" id="reel" aria-labelledby="reel-h">
-  <div class="reel-pin">
-    <div class="wrap reel-head"><h2 id="reel-h">Fresh from <em>the chair</em></h2><a class="link" href="gallery.html">See the gallery</a></div>
-    <div class="reel-view" id="reel-view"><ul class="reel-track" id="reel-track"></ul></div>
-    <div class="wrap"><div class="reel-bar" aria-hidden="true"><i id="reel-bar"></i></div></div>
-  </div>
-</section>
-
-<section class="sec night" id="styles">
+<section class="sec" id="styles">
   <div class="wrap finder">
     <div>
       <h2>Find <em>your</em> style</h2>
-      <p class="dim" style="margin:10px 0 26px;max-width:26em">Thirteen kinds of style, 119 options. Each one shows its price and how long it takes.</p>
+      <p class="muted" style="margin:10px 0 26px;max-width:26em">Thirteen kinds of style, 119 options. Each one shows its price and how long it takes.</p>
       <div class="stylelist" id="cats"></div>
     </div>
     <div class="preview" aria-hidden="true"><div class="blob" id="pv"><img id="pv-img" src="assets/red-jumbo.webp" alt=""></div><p id="pv-cap">Braids</p></div>
@@ -84,6 +71,7 @@
   </div>
 </section>
 
+<div class="suite">
 <section class="room" id="room">
   <img src="assets/studio.webp" alt="The Intshi Hair studio waiting area with two cream armchairs, a round side table and glowing wall lights" width="1434" height="1074">
   <div class="wrap"><div class="room-text">
@@ -98,6 +86,13 @@
   </div></div>
 </section>
 
+<section class="chair" id="reel" aria-labelledby="reel-h">
+  <div class="wrap reel-head"><h2 id="reel-h">Fresh from <em>the chair</em></h2>
+    <div class="reel-nav"><a class="link" href="gallery.html">See the gallery</a><button id="reel-prev" aria-label="Previous photos"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button id="reel-next" aria-label="More photos"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
+  <div class="reel-view" id="reel-view" tabindex="0" aria-label="Recent styles"><ul class="reel-track" id="reel-track"></ul></div>
+</section>
+
 <section class="sec night" id="reviews">
   <div class="wrap">
     <p class="rating" style="margin-bottom:28px"><span class="stars" aria-hidden="true">★★★★★</span><span><b>5.0</b> from 64 reviews on Google</span></p>
@@ -109,6 +104,7 @@
     <div class="dots" id="dots" role="tablist" aria-label="Reviews"><button class="on" aria-label="Review 1"></button><button aria-label="Review 2"></button><button aria-label="Review 3"></button></div>
   </div>
 </section>
+</div>
 
 <section class="sec">
   <div class="wrap two">
@@ -134,7 +130,6 @@
   </div>
 </section>
 
-<div class="faces" aria-hidden="true"><div class="faces-in" id="faces"></div></div>
 <section class="cta">
   <div class="wrap"><h2>Ready for your <em>next style?</em></h2><p>Pick a style, pick a time, and your chair is held.</p><a class="btn glow" href="book.html">Book an appointment</a></div>
 </section>
