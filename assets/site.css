@@ -1,6 +1,6 @@
-@font-face{font-family:'Figtree';font-style:normal;font-display:swap;font-weight:300 900;src:url(assets/figtree.woff2) format('woff2-variations')}
-@font-face{font-family:'Bodoni Moda';font-style:normal;font-display:swap;font-weight:400 900;src:url(assets/bodoni.woff2) format('woff2-variations')}
-@font-face{font-family:'Bodoni Moda';font-style:italic;font-display:swap;font-weight:400 900;src:url(assets/bodoni-i.woff2) format('woff2-variations')}
+@font-face{font-family:'Figtree';font-style:normal;font-display:swap;font-weight:300 900;src:url(figtree.woff2) format('woff2-variations')}
+@font-face{font-family:'Bodoni Moda';font-style:normal;font-display:swap;font-weight:400 900;src:url(bodoni.woff2) format('woff2-variations')}
+@font-face{font-family:'Bodoni Moda';font-style:italic;font-display:swap;font-weight:400 900;src:url(bodoni-i.woff2) format('woff2-variations')}
 :root{
   --ink:#1F1613;--ink2:#5E514A;--ink3:#93857C;--line:#E0D4C4;--paper:#F5EEE4;--soft:#ECE2D4;--gold:#A9741C;--gold-bg:#F6E2B8;--night:#1B1310;--glow:#FFC56E;--blush:#E7A9B6;--d:'Bodoni Moda',Didot,'Times New Roman',serif;--ok:#1F6B45;--warn:#9A5B00;
   --f:Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;--e:cubic-bezier(.2,.7,.2,1);--r:10px;
@@ -633,3 +633,14 @@ h2{font-size:clamp(27px,3.1vw,42px);line-height:1.08}
   .cta{padding:64px 0}
 }
 @media (prefers-reduced-motion:reduce){.arches figure,.stylelist .cat{opacity:1;transform:none}}
+
+/* ---------- final pass ---------- */
+:focus-visible{outline:2px solid #B08D57;outline-offset:3px}
+.dots button,.dots button.on{height:26px;background:none;overflow:visible}
+.dots button::before{content:"";position:absolute;left:0;right:0;top:12px;height:2px;border-radius:2px;background:#4A3A30}
+.dots button.on::after{inset:12px 0 auto 0;height:2px;border-radius:2px}
+.dots{margin-top:18px}
+.rating{min-height:32px}
+h1,h2{font-weight:400}
+.nums dd,.reel-track b,.stylelist .cat b,.quotes blockquote{font-weight:400}
+@media (max-width:960px){.sum{order:0}.book{padding-top:24px}}
